@@ -1,0 +1,43 @@
+echo "# Taha" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/muhammedtahakahya9-collab/Taha.git
+git push -u origin main<!DOCTYPE html>
+<html>
+<head>
+<title>Mini FPS</title>
+<style>
+body { margin:0; background:black; color:white; text-align:center; }
+#target {
+  width:50px; height:50px;
+  background:red; position:absolute;
+}
+</style>
+</head>
+<body>
+
+<h2>Puan: <span id="score">0</span></h2>
+<div id="target"></div>
+
+<script>
+let score = 0;
+const target = document.getElementById("target");
+
+function moveTarget(){
+  target.style.top = Math.random()*90+"vh";
+  target.style.left = Math.random()*90+"vw";
+}
+
+target.onclick = () => {
+  score++;
+  document.getElementById("score").innerText = score;
+  moveTarget();
+}
+
+moveTarget();
+</script>
+
+</body>
+</html>
